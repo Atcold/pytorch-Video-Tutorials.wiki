@@ -1,5 +1,3 @@
-# Welcome to the wiki section
-
 Welcome to the pyTorch-Video-Tutorials wiki!  
 In this page I'm planning to outline the structure for my new video tutorials on [*PyTorch*](http://pytorch.org/).
 
