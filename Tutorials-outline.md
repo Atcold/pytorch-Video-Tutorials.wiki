@@ -1,4 +1,5 @@
 This is roughly the structure that I have in mind.
+I will cover only Python 3 given that Python 2 has left 3 years of life, more or less (see [retirement count down](https://pythonclock.org/)).
 
  1. **Getting started**
   1. *Python* 3 crash course  
